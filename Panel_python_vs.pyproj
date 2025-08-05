@@ -1,0 +1,55 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>7f90a1dc-96d2-484c-92d1-71f58c5d7ec7</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>apk_main\main.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>Panel_python_vs</Name>
+    <RootNamespace>Panel_python_vs</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="apk_main\" />
+    <Folder Include="apk_main\__pycache__\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="apk_main\altdata.txt" />
+    <Content Include="apk_main\horizontdata.txt" />
+    <Content Include="apk_main\knotsdata.txt" />
+    <Content Include="apk_main\kompasdata.txt" />
+    <Content Include="apk_main\multidata.txt" />
+    <Content Include="apk_main\pressdata.txt" />
+    <Content Include="apk_main\tachdata.txt" />
+    <Content Include="apk_main\VSdata.txt" />
+    <Content Include="apk_main\__pycache__\animation.cpython-310.pyc" />
+    <Content Include="apk_main\__pycache__\animation.cpython-312.pyc" />
+    <Content Include="apk_main\__pycache__\buttons.cpython-310.pyc" />
+    <Content Include="apk_main\__pycache__\buttons.cpython-312.pyc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="apk_main\animation.py" />
+    <Compile Include="apk_main\buttons.py" />
+    <Compile Include="apk_main\main.py" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
